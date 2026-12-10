@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Oloba Isaac Ayoola — Frontend Web Developer from Nigeria.">
+  <meta name="theme-color" content="#232135">
+  <title>Oloba Isaac Ayoola | Frontend Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+  <div class="app" id="app">
+    <header class="header" id="header">
+      <a class="brand" href="#home" aria-label="Oloba Isaac Ayoola home">OIA<span>.</span></a>
+
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#mail">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-switch" id="themeToggle" type="button" aria-label="Switch to light theme" title="Toggle theme">
+          <span id="themeIcon" aria-hidden="true">☀</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+      <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation" aria-hidden="true">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#mail">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="home page-padding" id="home">
+        <div class="home-text">
+          <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+          <h1>Hi, I'm <span class="gradient-text">Oloba Isaac Ayoola</span><br>
+            <button class="wave" id="waveButton" type="button" aria-label="Tap the waving hand">👋🏾</button>
+            <span class="wave-message" id="waveMessage" aria-live="polite"></span>
+          </h1>
+          <div class="typewriter-wrap">
+            <span id="typewriter" class="typewriter" aria-live="polite"></span><span class="typing-cursor">|</span>
+          </div>
+          <div class="hero-buttons">
+            <a class="btn primary-btn" href="#mail">Hire Me</a>
+            <a class="btn outline-btn" href="https://drive.google.com/uc?export=download&id=1sdWBcHMtnVBfJ11o3WPqfLD280Qmi0vC" target="_blank" rel="noopener">View Resume</a>
+          </div>
+        </div>
+      </section>
+
+      <div class="content-panel">
+        <section class="section page-padding reveal" id="projects">
+          <p class="eyebrow">SOME THINGS I'VE BUILT</p>
+          <h2>My Projects</h2>
+          <div class="projects-grid" id="projectsGrid"></div>
+        </section>
+
+        <section class="section page-padding reveal socials-section" id="socials">
+          <p class="eyebrow">LET'S CONNECT</p>
+          <h2>Find Me @ The Web</h2>
+          <div class="social-grid">
+            <article class="social-card insta">
+              <div class="social-icon" aria-hidden="true">◎</div>
+              <p>Instagram</p>
+              <a href="https://www.instagram.com/olobaisaac/" target="_blank" rel="noopener">Let's Connect</a>
+            </article>
+            <article class="social-card git">
+              <div class="social-icon" aria-hidden="true">⌘</div>
+              <p>GitHub</p>
+              <a href="https://github.com/Ayoola-Oloba" target="_blank" rel="noopener">Let's Connect</a>
+            </article>
+            <article class="social-card twit">
+              <div class="social-icon" aria-hidden="true">𝕏</div>
+              <p>Twitter</p>
+              <a href="https://x.com/OlobaIsaac?t=3VV_pmUqjzS3mZ9jYo1DZg&s=09" target="_blank" rel="noopener">Let's Connect</a>
+            </article>
+            <article class="social-card link">
+              <div class="social-icon" aria-hidden="true">in</div>
+              <p>LinkedIn</p>
+              <a href="https://linkedin.com/in/oloba-isaac-ayoola-036895319?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener">Let's Connect</a>
+            </article>
+          </div>
+        </section>
+
+        <section class="section page-padding reveal about-section" id="about">
+          <p class="eyebrow">A LITTLE ABOUT ME</p>
+          <h2>Get To Know Me</h2>
+          <div class="about-copy">
+            <p>Hi, I am Oloba Isaac Ayoola, a passionate Frontend Web Developer from Nigeria. I specialize in creating responsive, accessible, and user-centric websites and web applications. I have a deep understanding of HTML, CSS, JavaScript, React, and WordPress, and I’m always looking to improve my skills and stay current with the latest trends in the tech industry.</p>
+            <p>I studied Computer Science at Federal University, Lokoja, where I developed a love for coding and problem-solving. Since then, I have had the privilege of working with amazing teams on a variety of exciting projects—from building dynamic user interfaces to creating complex websites and web pages. One of my favorite tools is React, but I am always experimenting with new frameworks and libraries.</p>
+            <p>I am passionate about building products that not only look great but also provide seamless, intuitive experiences for users. I believe that great design and functionality go hand in hand, and I am always excited to tackle the next challenge that allows me to bring my ideas to life.</p>
+            <p>In addition to my technical skills, I am always looking for opportunities to grow, collaborate, and push my limits.</p>
+            <p>When I am not coding, you will find me drawing or watching a movie.</p>
+            <p>If you are interested in working with me, collaborating on a project, or just want to chat about web development, feel free to get in touch.</p>
+          </div>
+        </section>
+
+        <section class="section page-padding reveal skills-section" id="skills">
+          <p class="eyebrow">TOOLS I WORK WITH</p>
+          <h2>My Skills</h2>
+          <div class="skills-grid">
+            <div class="skill js"><span class="skill-symbol">JS</span><p>JavaScript</p></div>
+            <div class="skill html"><span class="skill-symbol">&lt;/&gt;</span><p>HTML</p></div>
+            <div class="skill css"><span class="skill-symbol">#</span><p>CSS</p></div>
+            <div class="skill react"><span class="skill-symbol">⚛</span><p>React</p></div>
+            <div class="skill wordpress"><span class="skill-symbol">W</span><p>WordPress</p></div>
+          </div>
+        </section>
+      </div>
+
+      <section class="section page-padding reveal contact-section" id="mail">
+        <p class="eyebrow">HAVE A PROJECT IN MIND?</p>
+        <h2>Get In Touch</h2>
+        <form id="contactForm" novalidate>
+          <div class="form-field">
+            <label for="name">Name</label>
+            <input id="name" name="from_name" type="text" placeholder="Your name" autocomplete="name" required>
+          </div>
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input id="email" name="reply_to" type="email" placeholder="Your email address" autocomplete="email" required>
+          </div>
+          <fieldset class="subject-field">
+            <legend>Subject</legend>
+            <div class="subject-options">
+              <label><input type="radio" name="subject" value="work"> <span>Work</span></label>
+              <label><input type="radio" name="subject" value="collaboration"> <span>Collaboration</span></label>
+              <label><input type="radio" name="subject" value="chat"> <span>Chat</span></label>
+            </div>
+            <input id="otherSubject" name="other_subject" type="text" placeholder="Other (please specify)">
+          </fieldset>
+          <div class="form-field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="7" placeholder="Write your message here..." required></textarea>
+            <small class="form-hint">Please provide a message of more than 100 characters.</small>
+          </div>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          <button class="send-button" id="sendButton" type="submit">Send Message</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer-panel">
+      <p>Thank you for scrolling💘</p>
+      <button class="back-to-top" id="backToTop" type="button" aria-label="Scroll to top">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+      </button>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
